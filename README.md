@@ -1,8 +1,8 @@
 ## Hi there 👋 There is my omarchy projects ;)
 
-[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/prism-dark)
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/artists/eudunitrwe)
 
-[![Listed on Omarchy Plugin Marketplace](https://raw.githubusercontent.com/eudunitrwe/omarchy-w-manager/073fe93699666ad51dbc105095d959bbec521f67/assets/plugins-badge-logo.svg)](https://plugins.omarchy.org/plugin.html?id=eudunitrwe.w-manager)
+[![Listed on Omarchy Plugin Marketplace](https://raw.githubusercontent.com/eudunitrwe/omarchy-w-manager/073fe93699666ad51dbc105095d959bbec521f67/assets/plugins-badge-logo.svg)](https://plugins.omarchy.org/index.html?author=eudunitrwe)
 <!--
 **eudunitrwe/eudunitrwe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
