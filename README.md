@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/prism-dark)
+
 <!--
 **eudunitrwe/eudunitrwe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
