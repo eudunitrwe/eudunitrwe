@@ -1,5 +1,5 @@
 ## Hi there 👋 
-### There is my omarchy projects.
+### There is my projects & omarchy works.
 ### Enjoy ;)
 
 [![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/artists/eudunitrwe)
